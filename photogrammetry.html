@@ -6,10 +6,10 @@
 -->
 <html>
 	<head>
-		<title>Contact</title>
+		<title>Photogrammetry</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/main.css?v=20261130-10" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
 		<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -49,27 +49,42 @@
 				<div class="wrapper style1">
 
 					<div class="container">
-						<article id="main" class="special">
-							<header>
-								<h2>Hello</h2>
-								<p>
-									In-water colony level photogrammetry<br />
-									<a href="https://www.protocols.io/view/image-capture-for-3d-photogrammetry-of-stony-coral-bp2l6xj1rlqe/v1">View protocol</a>
-								</p>
-
-								<header>
-								<h3>3D model of Acropora cervicornis</h3>
-								</header>
-									<div class="video-container">
-										<iframe src="https://www.youtube.com/embed/-Euy1x6hAgM" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-									</div>
-										<p>
-											Pretium tellus in euismod a integer sodales neque. Nibh quis dui quis mattis eget imperdiet venenatis
-											feugiat. Neque primis ligula cum erat aenean tristique luctus risus ipsum praesent iaculis. Fermentum elit
-											ut nunc urna volutpat donec cubilia commodo risus morbi. Lobortis vestibulum velit malesuada ante
-											egestas odio nisl duis sociis purus faucibus morbi. Eget massa mus etiam sociis pharetra magna.
-										</p>
-							</header>
+						<article id="main">
+							<div class="action-steps photogrammetry-protocols">
+								<section aria-labelledby="fragrammeter-title">
+									<header>
+										<h2 id="fragrammeter-title" class="protocol-title">In-air Image Capture:<br />Fragrammeter</h2>
+									</header>
+									<p class="image-capture-entry"><strong>In-air image capture of coral fragments using the Fragrammeter</strong><br />
+										Instrument construction guidelines in prep, <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>see draft here</strong></a>. Manuscript in prep.
+									</p>
+									<section class="photogrammetry-model special">
+										<div class="video-container">
+											<iframe src="https://www.youtube.com/embed/-Euy1x6hAgM" title="3D model of Acropora cervicornis" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+										</div>
+									</section>
+								</section>
+								<section aria-labelledby="scoupr-title">
+									<header>
+										<h2 id="scoupr-title" class="protocol-title">In-water Image Capture:<br />SCOUPR</h2>
+									</header>
+									<p class="image-capture-entry">When imaging coral outplants while on scuba, the CEE lab always includes a <strong>SCOUPR (Scaling and Color Object for Underwater Photogrammetry References)</strong>. Waterproof scalebars on the arms of this tool allow us to automatically scale models during processing.
+									</p>
+									<p class="image-capture-entry">See our SCOUPR construction and underwater imaging protocol <a href="https://www.protocols.io/view/image-capture-for-3d-photogrammetry-of-stony-coral-bp2l6xj1rlqe/v1"><strong>here</strong></a>.</p>
+									<span class="image fit scoupr-photo">
+										<img src="images/DL101_062923.png" alt="In-water coral photogrammetry using SCOUPR" />
+									</span>
+								</section>
+								<section class="model-construction-card" aria-labelledby="model-construction-title">
+									<header>
+										<h2 id="model-construction-title" class="protocol-title">Model Construction</h2>
+									</header>
+									<p class="model-construction-entry"><strong>Batch processing scaled 3D models using Agisoft Metashape and a HPC system</strong><br />
+										Protocol in prep, <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02"><strong>see draft here</strong></a>.
+									</p>
+									<p class="model-construction-entry">Scripts available on <a href="https://github.com/mayagomez/metashape_batch_process">GitHub</a>.</p>
+								</section>
+							</div>
 						</article>
 					</div>
 				</div>

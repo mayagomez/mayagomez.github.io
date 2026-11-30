@@ -2756,6 +2756,65 @@ input, select, textarea {
 		margin-bottom: 1em;
 	}
 
+	#main .photogrammetry-protocols > section {
+		padding: 2em;
+	}
+
+	.photogrammetry-protocols > .model-construction-card {
+		grid-column: 1 / -1;
+	}
+
+	.photogrammetry-protocols > section > header {
+		margin-bottom: 2em;
+		text-align: center;
+	}
+
+	.photogrammetry-protocols .protocol-title {
+		display: inline-block;
+		padding: 0.6em 0.8em;
+		background: #ef8376;
+		color: #fff;
+		font-size: 1.5em;
+		font-weight: 700;
+		line-height: 1.25;
+	}
+
+	.photogrammetry-protocols p {
+		text-align: left;
+	}
+
+	.photogrammetry-protocols .image-capture-entry,
+	.photogrammetry-protocols .model-construction-entry {
+		text-align: center;
+	}
+
+	.image-capture-entry strong,
+	.model-construction-entry strong {
+		font-weight: 700;
+	}
+
+	.photogrammetry-protocols a strong {
+		color: inherit;
+	}
+
+	.photogrammetry-protocols p:last-child {
+		margin-bottom: 0;
+	}
+
+	.scoupr-photo {
+		overflow: hidden;
+	}
+
+	.scoupr-photo img {
+		transform: translate(4%, 6%) scale(1.3);
+		transform-origin: center;
+	}
+
+	.photogrammetry-model {
+		max-width: 56em;
+		margin: 1em auto 0;
+	}
+
 	.action-step-number {
 		display: flex;
 		align-items: center;
