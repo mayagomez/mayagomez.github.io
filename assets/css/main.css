@@ -2756,6 +2756,12 @@ input, select, textarea {
 		margin-bottom: 1em;
 	}
 
+	.wrapper.photogrammetry-wrapper {
+		margin-bottom: 0;
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+
 	#main .photogrammetry-protocols > section {
 		padding: 2em;
 	}
@@ -2810,9 +2816,14 @@ input, select, textarea {
 		transform-origin: center;
 	}
 
-	.photogrammetry-model {
+	#main .photogrammetry-model {
 		max-width: 56em;
-		margin: 1em auto 0;
+		margin: 0 auto 2em;
+		padding-top: 0;
+	}
+
+	.image-capture-entry:has(+ .photogrammetry-model) {
+		margin-bottom: 0;
 	}
 
 	.action-step-number {
