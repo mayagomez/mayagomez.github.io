@@ -9,7 +9,7 @@
 		<title>Photogrammetry</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css?v=20261130-19" />
+		<link rel="stylesheet" href="assets/css/main.css?v=20261201-12" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
 		<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -56,7 +56,7 @@
 										<h2 id="fragrammeter-title" class="protocol-title">In-air Image Capture:<br />Fragrammeter</h2>
 									</header>
 									<p class="image-capture-entry">When imaging aquarium-reared coral fragments, we use the <strong>Fragrammeter</strong>, a custom platform with five mounted cameras that captures 160 high resolution images in less than one minute.</p>
-									<p class="image-capture-entry">Interested in building your own? <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>Take a look at our (draft) build guide.</strong></a> Two construction options use either pre-fabricated parts or DIY plywood.</p>
+									<p class="image-capture-entry">Interested in building your own? <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>Take a look at our (draft) build guide.</strong></a> Construction options use either pre-fabricated parts or DIY plywood.</p>
 									<span class="image fit fragrammeter-photo">
 										<img src="images/FragramBuildOptions.png" alt="Fragrammeter construction options using pre-fabricated parts or DIY plywood" />
 									</span>
@@ -79,8 +79,8 @@
 										<h2 id="model-construction-title" class="protocol-title">Batch Processing 3D Models</h2>
 									</header>
 									<p class="model-construction-entry">Using custom scripts and command-line Agisoft Metashape, we batch process hundreds of 3D models at a time, either remotely on an HPC system or locally. Models are automatically scaled during processing and can optionally be centered within local coordinate systems for easier time-series comparisons (Fragrammeter image sets only).</p>
-									<p class="model-construction-entry"><a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02"><strong>See our (draft) pipeline here.</strong></a></p>
-									<p class="model-construction-entry"><a href="https://github.com/mayagomez/metashape_batch_process"><strong>Scripts available on GitHub.</strong></a></p>
+									<p class="model-construction-entry">Interested in batch processing models? <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02"><strong>See our (draft) pipeline here.</strong></a><br />
+										<a href="https://github.com/mayagomez/metashape_batch_process"><strong>Scripts available on GitHub.</strong></a></p>
 									<section class="photogrammetry-model special">
 										<div class="video-container">
 											<video autoplay loop muted playsinline controls preload="metadata" aria-label="Rotating 3D coral model">
@@ -88,7 +88,19 @@
 												Your browser does not support embedded video. <a href="images/31-1_movie.mp4">View the coral model video</a>.
 											</video>
 										</div>
+										<p class="model-construction-entry"><a href="https://www.youtube.com/watch?v=-Euy1x6hAgM">View on YouTube</a></p>
 									</section>
+								</section>
+								<section class="metashape-tools" aria-labelledby="metashape-tools-title">
+									<header>
+										<h2 id="metashape-tools-title" class="protocol-title">Custom Metashape Tools</h2>
+									</header>
+									<p class="model-construction-entry metashape-script-paths">Custom tools make working with models built from Fragrammeter image sets even easier. Simply save the python script to your Metashape Pro scripts directory and restart. See the <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02">batch processing pipeline</a> for more info.</p>
+									<ol class="metashape-tool-list">
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/ScaleAndCenter.py">Scale and Center Model</a></li>
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/MoveRegionVertically.py">Move Region Vertically</a></li>
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/CropModelbyRegion.py">Crop Model by Region</a></li>
+									</ol>
 								</section>
 							</div>
 						</article>

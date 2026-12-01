@@ -2767,7 +2767,8 @@ input, select, textarea {
 		padding: 2em;
 	}
 
-	.photogrammetry-protocols > .model-construction-card {
+	.photogrammetry-protocols > .model-construction-card,
+	.photogrammetry-protocols > .metashape-tools {
 		grid-column: 1 / -1;
 	}
 
@@ -2789,7 +2790,7 @@ input, select, textarea {
 	@media screen and (max-width: 736px) {
 		.photogrammetry-protocols .protocol-title {
 			padding: 0.6em 0.5em;
-			font-size: 1.1em;
+			font-size: 1.2em;
 		}
 	}
 
@@ -2831,10 +2832,30 @@ input, select, textarea {
 		transform-origin: center;
 	}
 
+	.model-construction-entry:has(+ .photogrammetry-model) {
+		margin-bottom: 0;
+	}
+
 	#main .photogrammetry-model {
 		max-width: 56em;
 		margin: 0 auto;
 		padding-top: 0;
+	}
+
+	.metashape-script-paths {
+		max-width: 56em;
+		margin: 0 auto;
+		text-align: left;
+	}
+
+	.metashape-script-paths code {
+		overflow-wrap: anywhere;
+	}
+
+	.metashape-tool-list {
+		display: table;
+		margin: 1em auto 0;
+		text-align: left;
 	}
 
 	.fragrammeter-photo {
