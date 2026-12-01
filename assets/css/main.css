@@ -2622,7 +2622,7 @@ input, select, textarea {
 				text-align: center;
 			}
 
-/* Format YouTube videos to fill their container */
+/* Format embedded videos to fill their container */
 
 	.video-container {
 		width: 100%;
@@ -2630,7 +2630,8 @@ input, select, textarea {
 		aspect-ratio: 16 / 9;
 	}
 
-	.video-container iframe {
+	.video-container iframe,
+	.video-container video {
 		display: block;
 		width: 100%;
 		height: 100%;
@@ -2811,6 +2812,10 @@ input, select, textarea {
 		overflow: hidden;
 	}
 
+	.scoupr-phenotyping {
+		margin-top: 1em;
+	}
+
 	.scoupr-photo img {
 		transform: translate(4%, 6%) scale(1.3);
 		transform-origin: center;
@@ -2818,12 +2823,12 @@ input, select, textarea {
 
 	#main .photogrammetry-model {
 		max-width: 56em;
-		margin: 0 auto 2em;
+		margin: 0 auto;
 		padding-top: 0;
 	}
 
-	.image-capture-entry:has(+ .photogrammetry-model) {
-		margin-bottom: 0;
+	.fragrammeter-photo {
+		margin-bottom: 2em;
 	}
 
 	.action-step-number {
