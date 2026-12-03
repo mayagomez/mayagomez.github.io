@@ -2877,10 +2877,46 @@ input, select, textarea {
 		line-height: 1;
 	}
 
+	.action-illustration-credit {
+		grid-column: 1 / -1;
+		margin: 0;
+		text-align: center;
+	}
+
 	#main section.action-page-meta {
 		margin: 0;
 		padding: 2.25em 0;
 		text-align: center;
+	}
+
+	.take-action-page #main section.action-page-meta {
+		padding-bottom: 3.25em;
+	}
+
+	.take-action-page .wrapper.style1 {
+		margin-bottom: 0;
+		padding-bottom: 0;
+	}
+
+	.action-page-meta .action-video-intro {
+		margin-top: 1em;
+		margin-bottom: 1.5em;
+	}
+
+	.action-video-button {
+		font-size: 1.25em;
+		max-width: 100%;
+		white-space: normal;
+	}
+
+	.action-video-button strong {
+		color: inherit;
+		font-weight: 700;
+	}
+
+	.video-container.action-video {
+		max-width: 30em;
+		margin: 0 auto;
 	}
 
 	.action-page-meta p {
@@ -3115,7 +3151,7 @@ input, select, textarea {
 
 			.take-action-page #main section.action-page-meta {
 				margin: 0;
-				padding: 2.25em 0;
+				padding: 2.25em 0 3.25em;
 			}
 
 			.take-action-page .wrapper.style1 {
