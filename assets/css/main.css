@@ -2432,6 +2432,23 @@ input, select, textarea {
 		margin-bottom: 0;
 	}
 
+	.about-me-page .wrapper.style1 {
+		padding-top: 2.25em;
+	}
+
+	.about-me-page #main > header {
+		margin-bottom: 1em;
+	}
+
+	.about-me-page #main > header > p {
+		margin: 0;
+	}
+
+	#sidebar .personal-story {
+		font-size: 0.9em;
+		line-height: 1.7;
+	}
+
 /* Sidebar */
 
 	#sidebar > hr {
@@ -2664,6 +2681,73 @@ input, select, textarea {
 
 	.scale-carousel {
 		background: #f0f4f4;
+	}
+
+	.wrapper.techniques-wrapper {
+		background: #f0f4f4;
+		padding: 2em;
+	}
+
+	.technique-cards {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 2em;
+		max-width: 80em;
+		margin: 0 auto;
+	}
+
+	.technique-cards > article {
+		min-width: 0;
+		margin: 0;
+		padding: 0 1em 1em;
+		background: #fff;
+		text-align: center;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.technique-cards .image.featured {
+		width: calc(100% + 2em);
+		margin: 0 -1em 1em;
+	}
+
+	.technique-cards .image img {
+		aspect-ratio: 4 / 3;
+		object-fit: contain;
+	}
+
+	.technique-cards header {
+		margin-bottom: 1em;
+	}
+
+	.technique-cards p {
+		margin-bottom: 0;
+		text-align: center;
+	}
+
+	@media (hover: hover) {
+		.technique-cards > article:hover {
+			transform: translateY(-0.2em);
+			box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.08);
+		}
+	}
+
+	@media screen and (max-width: 736px) {
+		.wrapper.techniques-wrapper {
+			padding: 1em;
+		}
+
+		.technique-cards {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	.fish-card .image.featured,
+	.wonderkids-card > .video-container {
+		margin-bottom: 1em;
+	}
+
+	.wonderkids-card > header {
+		margin-bottom: 1em;
 	}
 
 	.research-intro {
