@@ -56,7 +56,7 @@
 										<h2 id="fragrammeter-title" class="protocol-title">In-air Image Capture:<br />Fragrammeter</h2>
 									</header>
 									<p class="image-capture-entry">When imaging aquarium-reared coral fragments, we use the <strong>Fragrammeter</strong>, a custom platform with five mounted cameras that captures 160 high resolution images in less than one minute.</p>
-									<p class="image-capture-entry">Interested in building your own? <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>Take a look at our (draft) build guide.</strong></a> Construction options use either pre-fabricated parts or DIY plywood.</p>
+									<p class="image-capture-entry">Interested in building your own? <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>Take a look at our build guide (draft).</strong></a> Construction options use either pre-fabricated parts or DIY plywood.</p>
 									<span class="image fit fragrammeter-photo">
 										<img src="images/FragramBuildOptions.png" alt="Fragrammeter construction options using pre-fabricated parts or DIY plywood" />
 									</span>
@@ -78,9 +78,8 @@
 									<header>
 										<h2 id="model-construction-title" class="protocol-title">Batch Processing 3D Models</h2>
 									</header>
-									<p class="model-construction-entry">Using custom scripts and command-line Agisoft Metashape, we batch process hundreds of 3D models at a time, either remotely on an HPC system or locally. Models are automatically scaled during processing and can optionally be centered within local coordinate systems for easier time-series comparisons (Fragrammeter image sets only).</p>
-									<p class="model-construction-entry">Interested in batch processing models? <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02"><strong>See our (draft) pipeline here.</strong></a><br />
-										<a href="https://github.com/mayagomez/metashape_batch_process"><strong>Scripts available on GitHub.</strong></a></p>
+									<p class="model-construction-entry">Using custom scripts and command-line Agisoft Metashape, we batch process hundreds of 3D models at a time either locally via script activation in the Metashape GUI or remotely on a high performance computing system (HPC). Models are automatically scaled during processing and can be optionally centered within local coordinate systems for easier time-series comparisons (Fragrammeter image sets only).</p>
+									<p class="model-construction-entry"><strong>Interested in batch processing?</strong> You'll find all of the required scripts and files for local and remote processing on <a href="https://github.com/mayagomez/metashape_batch_process/tree/main"><strong>GitHub</strong></a>, partitioned by the specific image collection method (SCOUPR or Fragrammeter). Please see our <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02"><strong>remote processing pipeline (draft)</strong></a> for support in setting up and building models on a HPC system.</p>
 									<section class="photogrammetry-model special">
 										<div class="video-container">
 											<video autoplay loop muted playsinline controls preload="metadata" aria-label="Rotating 3D coral model">
@@ -95,11 +94,11 @@
 									<header>
 										<h2 id="metashape-tools-title" class="protocol-title">Custom Metashape Tools</h2>
 									</header>
-									<p class="model-construction-entry metashape-script-paths">Custom tools make working with models built from Fragrammeter image sets even easier. Simply save the python script to your Metashape Pro scripts directory and restart. See the <a href="https://www.protocols.io/private/B4455A9DC8E011F196DE0A58A9FEAC02">batch processing pipeline</a> for more info.</p>
+									<p class="model-construction-entry metashape-script-paths">Custom tools make working with models built from Fragrammeter image sets even easier. Simply save the python script to your Metashape Pro scripts directory and restart. Please see our <a href="https://www.protocols.io/private/5382A30A4FCB11F1B4060A58A9FEAC02"><strong>Fragrammeter build guide (draft)</strong></a> for more information on how to use these tools.</p>
 									<ol class="metashape-tool-list">
-										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/ScaleAndCenter.py">Scale and Center Model</a></li>
-										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/MoveRegionVertically.py">Move Region Vertically</a></li>
-										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/GUI/GUI_tools/CropModelbyRegion.py">Crop Model by Region</a></li>
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/fragrammeter/GUI/GUI_fragram_tools/ScaleAndCenter.py">Scale and Center Model</a></li>
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/fragrammeter/GUI/GUI_fragram_tools/MoveRegionVertically.py">Move Region Vertically</a></li>
+										<li><a href="https://github.com/mayagomez/metashape_batch_process/blob/main/fragrammeter/GUI/GUI_fragram_tools/CropModelbyRegion.py">Crop Model by Region</a></li>
 									</ol>
 								</section>
 							</div>

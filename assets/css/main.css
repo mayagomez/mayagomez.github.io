@@ -2696,6 +2696,28 @@ input, select, textarea {
 		margin: 0 auto;
 	}
 
+	.additional-techniques {
+		max-width: 80em;
+		margin: 2em auto;
+		padding: 2em;
+		background: #fff;
+	}
+
+	.additional-techniques ul {
+		margin-bottom: 0;
+	}
+
+	.techniques-field-photo {
+		max-width: 56em;
+		margin: 2em auto 0;
+	}
+
+	.techniques-field-photo img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
 	.technique-cards > article {
 		min-width: 0;
 		margin: 0;
@@ -2712,7 +2734,7 @@ input, select, textarea {
 
 	.technique-cards .image img {
 		aspect-ratio: 4 / 3;
-		object-fit: contain;
+		object-fit: cover;
 	}
 
 	.technique-cards header {
@@ -2741,6 +2763,38 @@ input, select, textarea {
 		}
 	}
 
+	.outreach-cards {
+		padding: 2em;
+		background: #f0f4f4;
+	}
+
+	.outreach-cards > article > header {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 5em;
+		margin-bottom: 0;
+		padding: 1em 0;
+	}
+
+	.outreach-cards .image img {
+		aspect-ratio: 16 / 9;
+		object-fit: contain;
+	}
+
+	.outreach-cards .video-container {
+		width: calc(100% + 2em);
+		margin-left: -1em;
+		margin-bottom: 1em;
+	}
+
+	.outreach-cards .button {
+		max-width: 100%;
+		padding: 0.75em 1em;
+		line-height: 1.4;
+		white-space: normal;
+	}
+
 	.fish-card .image.featured,
 	.wonderkids-card > .video-container {
 		margin-bottom: 1em;
@@ -2748,6 +2802,21 @@ input, select, textarea {
 
 	.wonderkids-card > header {
 		margin-bottom: 1em;
+	}
+
+	hr.publications-intro-divider,
+	hr.publications-divider {
+		top: 0;
+		margin: 2.5em 0;
+	}
+
+	#main section.publications-section {
+		padding-top: 0;
+	}
+
+	.publications-section,
+	.publications-section > p:last-child {
+		margin-bottom: 0;
 	}
 
 	.research-intro {
